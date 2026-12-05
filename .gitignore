@@ -1,0 +1,25 @@
+# Dependencies
+url-shortener-react/node_modules/
+
+# Build output
+url-shortener-react/dist/
+url-shortener-sb/target/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Logs
+*.log
+frontend-dev.log
+frontend-dev.err.log
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

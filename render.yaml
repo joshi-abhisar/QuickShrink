@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: traxl-backend
+    runtime: docker
+    rootDir: url-shortener-sb
+    dockerfilePath: Dockerfile
+    plan: free
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: DATABASE_DRIVER
+        value: org.postgresql.Driver
+      - key: DATABASE_DIALECT
+        value: org.hibernate.dialect.PostgreSQLDialect
+      - key: JWTS_SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
