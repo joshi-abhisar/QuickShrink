@@ -15,7 +15,7 @@
 
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/deepakprajapati8938-del/QuickShrink?style=for-the-badge&color=yellow)
+![Stars](https://img.shields.io/github/stars/joshi-abhisar/QuickShrink?style=for-the-badge&color=yellow)
 
 <br/>
 
@@ -256,7 +256,7 @@ QuickShrink/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/deepakprajapati8938-del/QuickShrink.git
+git clone https://github.com/joshi-abhisar/QuickShrink.git
 cd QuickShrink
 ```
 
